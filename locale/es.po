@@ -135,3 +135,7 @@ msgstr "Embalaje de producto"
 msgctxt "view:product.template:"
 msgid "Packaging"
 msgstr "Embalaje"
+
+msgctxt "model:product.pack,string:"
+msgid "Product Pack"
+msgstr "Embalaje de producto"
